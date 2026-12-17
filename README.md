@@ -22,7 +22,7 @@ The project combines deterministic security controls with an AI-assisted analysi
 
 ## Architecture
 
-![AI-Based Security Gateway architecture](assets/architecture.svg)
+![AI-Based Security Gateway architecture](ai-based-security-gateway.png)
 
 Editable Mermaid source:
 
