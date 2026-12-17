@@ -10,7 +10,7 @@ The project combines deterministic security controls with an AI-assisted analysi
 
 ## Dashboard
 
-![Dashboard](Screenshot 2026-12-16 141250.png)
+![Dashboard](./Screenshot 2026-12-16 141250.png)
 
 ## Key features
 
@@ -26,11 +26,11 @@ The project combines deterministic security controls with an AI-assisted analysi
 
 ## Diagram
 
-![AI-Based Security Gateway Diagram](vikneshvs-ai-based-security-gateway-diagram)
+![AI-Based Security Gateway Diagram](./vikneshvs-ai-based-security-gateway-diagram)
 
 ## Architecture
 
-![AI-Based Security Gateway architecture](ai-based-security-gateway.png)
+![AI-Based Security Gateway architecture](./ai-based-security-gateway.png)
 
 Editable Mermaid source:
 
