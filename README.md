@@ -8,6 +8,10 @@ The project combines deterministic security controls with an AI-assisted analysi
 
 > **Project status:** Prototype / controlled-testing project. The report records successful gateway and backend connectivity checks and one SQL-injection test blocked with HTTP 403 and risk score 80. End-to-end Qwen3 integration, dashboard availability, broad attack coverage, performance, and production readiness require independent validation. This project is not a production-grade WAF.
 
+## Dashboard
+
+![Dashboard]()
+
 ## Key features
 
 - **HTTP request inspection** before traffic reaches the protected backend.
@@ -19,6 +23,9 @@ The project combines deterministic security controls with an AI-assisted analysi
 - **Modular FastAPI architecture** separating gateway, backend, dashboard, and supporting components.
 - **AI-assisted analysis pathway** designed around Ollama and Qwen3, with gateway-side validation of model output.
 - **Ubuntu / AWS EC2 deployment** supported by Nginx, systemd, SSH, and SCP.
+
+## Diagram
+![AI-Based Security Gateway architecture](vikneshvs-ai-based-security-gateway-diagram)
 
 ## Architecture
 
