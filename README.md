@@ -44,7 +44,7 @@ flowchart TD
     L --> M[Monitoring Dashboard]
 ```
 
-See [Architecture](docs/ARCHITECTURE.md) and [Working Methodology](docs/WORKING-METHODOLOGY.md) for details.
+See [Architecture](ARCHITECTURE.md) and [Working Methodology](WORKING-METHODOLOGY.md) for details.
 
 ## How it works
 
@@ -124,7 +124,7 @@ source venv/bin/activate
 python -m uvicorn backend.app:app --host 127.0.0.1 --port 9000
 ```
 
-For service automation, the deployment report documents systemd units for the gateway, backend, and dashboard, plus Nginx. See [Deployment Notes](docs/DEPLOYMENT.md). Do not publish private IPs, hostnames, credentials, SSH keys, or unredacted configuration.
+For service automation, the deployment report documents systemd units for the gateway, backend, and dashboard, plus Nginx. See [Deployment Notes](DEPLOYMENT.md). Do not publish private IPs, hostnames, credentials, SSH keys, or unredacted configuration.
 
 ## Recorded test evidence
 
@@ -138,7 +138,7 @@ The project report records these observations:
 | Dashboard end-to-end verification | Marked as requiring final independent verification |
 | Qwen3 end-to-end integration | Marked as requiring end-to-end validation |
 
-The SQL-injection result demonstrates handling of the tested payload only. It does not establish complete SQL-injection coverage or overall detection accuracy. See [Testing Notes](docs/TESTING.md).
+The SQL-injection result demonstrates handling of the tested payload only. It does not establish complete SQL-injection coverage or overall detection accuracy. See [Testing Notes](TESTING.md).
 
 ## Security and responsible use
 
@@ -153,11 +153,11 @@ Read [SECURITY.md](SECURITY.md) before reporting a vulnerability.
 
 ## Documentation
 
-- [Architecture](docs/ARCHITECTURE.md)
-- [Working Methodology](docs/WORKING-METHODOLOGY.md)
-- [Deployment Notes](docs/DEPLOYMENT.md)
-- [Testing Notes](docs/TESTING.md)
-- [Original Technical Project Report](docs/AI-Based-Security-Gateway-Project-Report.pdf)
+- [Architecture](ARCHITECTURE.md)
+- [Working Methodology](WORKING-METHODOLOGY.md)
+- [Deployment Notes](DEPLOYMENT.md)
+- [Testing Notes](TESTING.md)
+- [Original Technical Project Report](AI-Based-Security-Gateway-Project-Report.pdf)
 - [GitHub Repository About text and topics](GITHUB-ABOUT.md)
 
 ## Future improvements
