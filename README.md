@@ -10,7 +10,7 @@ The project combines deterministic security controls with an AI-assisted analysi
 
 ## Dashboard
 
-![Dashboard]()
+![Dashboard](Screenshot 2026-12-16 141250.png)
 
 ## Key features
 
@@ -25,7 +25,8 @@ The project combines deterministic security controls with an AI-assisted analysi
 - **Ubuntu / AWS EC2 deployment** supported by Nginx, systemd, SSH, and SCP.
 
 ## Diagram
-![AI-Based Security Gateway architecture](vikneshvs-ai-based-security-gateway-diagram)
+
+![AI-Based Security Gateway Diagram](vikneshvs-ai-based-security-gateway-diagram)
 
 ## Architecture
 
