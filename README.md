@@ -26,7 +26,7 @@ The project combines deterministic security controls with an AI-assisted analysi
 
 ## Diagram
 
-![AI-Based Security Gateway Diagram](./vikneshvs-ai-based-security-gateway-diagram)
+![AI-Based Security Gateway Diagram](https://raw.githubusercontent.com/vikneshvs/AI-Based-Security-Gateway/refs/heads/main/vikneshvs-ai-based-security-gateway-diagram.png)
 
 ## Architecture
 
