@@ -10,7 +10,7 @@ The project combines deterministic security controls with an AI-assisted analysi
 
 ## Dashboard
 
-![Dashboard](./Screenshot 2026-12-16 141250.png)
+![Dashboard](https://raw.githubusercontent.com/vikneshvs/AI-Based-Security-Gateway/refs/heads/main/Screenshot%202026-12-16%20141250.png)
 
 ## Key features
 
