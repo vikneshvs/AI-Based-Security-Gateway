@@ -172,18 +172,18 @@ Cybersecurity
 
 Programming
 
--Python application development.
--FastAPI implementation.
--Backend integration.
--API request processing.
--Logging mechanisms.
+- Python application development.
+- FastAPI implementation.
+- Backend integration.
+- API request processing.
+- Logging mechanisms.
 
 Artificial Intelligence
 
--Understanding language model integration.
--Ollama configuration.
--Qwen3 model exploration.
--AI-assisted threat analysis.
+- Understanding language model integration.
+- Ollama configuration.
+- Qwen3 model exploration.
+- AI-assisted threat analysis.
 
 Cloud Computing
 
