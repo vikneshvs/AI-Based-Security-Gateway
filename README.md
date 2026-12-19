@@ -162,21 +162,24 @@ Read [SECURITY.md](SECURITY.md) before reporting a vulnerability.
 
 ## LEARNING OUTCOMES
 This project provided practical experience in several technical areas.
+
 Cybersecurity
- Web application security.
- SQL Injection detection.
- HTTP request analysis.
- Security monitoring.
- Threat identification.
-Programming
- Python application development.
- FastAPI implementation.
- Backend integration.
- API request processing.
- Logging mechanisms.
+- Web application security.
+- SQL Injection detection.
+- HTTP request analysis.
+- Security monitoring.
+- Threat identification.
+
+Programming.
+-Python application development.
+-FastAPI implementation.
+-Backend integration.
+-API request processing.
+-Logging mechanisms.
+
 Artificial Intelligence
- Understanding language model integration.
- Ollama configuration.
+-Understanding language model integration.
+-Ollama configuration.
  Qwen3 model exploration.
  AI-assisted threat analysis.
 Cloud Computing
