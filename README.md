@@ -170,29 +170,35 @@ Cybersecurity
 - Security monitoring.
 - Threat identification.
 
-Programming.
+# Programming
+
 -Python application development.
 -FastAPI implementation.
 -Backend integration.
 -API request processing.
 -Logging mechanisms.
 
-Artificial Intelligence
+# Artificial Intelligence
+
 -Understanding language model integration.
 -Ollama configuration.
- Qwen3 model exploration.
- AI-assisted threat analysis.
-Cloud Computing
- AWS EC2 deployment.
- Ubuntu server administration.
- SSH and SCP operations.
- Nginx configuration.
- systemd service management.
-Security Operations
- Log analysis.
- Attack testing.
- Risk assessment.
- Security event investigation
+-Qwen3 model exploration.
+-AI-assisted threat analysis.
+
+# Cloud Computing
+
+- AWS EC2 deployment.
+- Ubuntu server administration.
+- SSH and SCP operations.
+- Nginx configuration.
+- systemd service management.
+
+# Security Operations
+
+- Log analysis.
+- Attack testing.
+- Risk assessment.
+- Security event investigation
 
 ## Documentation
 
