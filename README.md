@@ -170,7 +170,7 @@ Cybersecurity
 - Security monitoring.
 - Threat identification.
 
-# Programming
+Programming
 
 -Python application development.
 -FastAPI implementation.
@@ -178,14 +178,14 @@ Cybersecurity
 -API request processing.
 -Logging mechanisms.
 
-# Artificial Intelligence
+Artificial Intelligence
 
 -Understanding language model integration.
 -Ollama configuration.
 -Qwen3 model exploration.
 -AI-assisted threat analysis.
 
-# Cloud Computing
+Cloud Computing
 
 - AWS EC2 deployment.
 - Ubuntu server administration.
@@ -193,7 +193,7 @@ Cybersecurity
 - Nginx configuration.
 - systemd service management.
 
-# Security Operations
+Security Operations
 
 - Log analysis.
 - Attack testing.
