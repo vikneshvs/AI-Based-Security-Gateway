@@ -202,11 +202,11 @@ Security Operations
 
 ## Documentation
 
+- [Original Technical Project Report]()
 - [Architecture](ARCHITECTURE.md)
 - [Working Methodology](WORKING-METHODOLOGY.md)
 - [Deployment Notes](DEPLOYMENT.md)
 - [Testing Notes](TESTING.md)
-- [Original Technical Project Report](AI-Based-Security-Gateway-Project-Report.pdf)
 - [GitHub Repository About text and topics](GITHUB-ABOUT.md)
 
 ## Future improvements
