@@ -202,7 +202,7 @@ Security Operations
 
 ## Documentation
 
-- [Original Technical Project Report]()
+- [Original Technical Project Report](https://github.com/vikneshvs/AI-Based-Security-Gateway/blob/main/AI%20BASED%20GATEWAY%20PROJECT.pdf)
 - [Architecture](ARCHITECTURE.md)
 - [Working Methodology](WORKING-METHODOLOGY.md)
 - [Deployment Notes](DEPLOYMENT.md)
